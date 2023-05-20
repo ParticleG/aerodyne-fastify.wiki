@@ -1,3 +1,7 @@
-# Welcome to the aerodyne-fastify wiki!
+## Welcome to the aerodyne-fastify wiki!
 
-- [[System Design | System Design]]
+- [Home](Home)
+- [System Design](System-Design)
+    - `class` [OicqClient](System-Design#class-oicqclient)
+        - [Overview](System-Design#overview)
+        - [Login States](System-Design#login-states)

@@ -1,4 +1,4 @@
-## OicqClient
+## `class` OicqClient
 
 ### Overview
 
